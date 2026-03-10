@@ -1,0 +1,157 @@
+body,h1,.signup-heading,.signup-para-heading {
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+}
+
+.main-div {
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 38px;
+    padding-top: 8px;
+  
+}
+
+#logo {
+    color: #0866ff;
+    font-size: 55px;
+    padding: 15px 0px;
+}
+form{
+      padding-bottom: 15px;
+    border-radius: 10px;
+}
+.signup-form {
+    background-color:white;
+    width: 440PX;
+    border-radius: 5px;
+
+}
+.form-heading{
+    text-align: center;
+    padding:10px; 
+    border-bottom: 1px solid #ccc;
+}
+.signup-heading{
+    padding-bottom: 5px;
+}
+.signup-para-heading{
+    color:#606770;
+    font-size: 16px;
+    padding: 0 0 3px 0;
+}
+.input-fields{
+    padding:10px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+      
+}
+input,select{ 
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width:100%;
+    margin-bottom:10px;
+    font-size: 15px;
+    
+}
+.half-width{
+    display: flex;
+    width:48%;
+}
+.full-width{
+    display: flex;
+    width: 100%;
+}
+label{
+font-size: 12px;
+color:#606770;
+display: inline;
+
+}
+.quat-width{
+    width: 33%;
+    display: flex;
+    padding-top: 10px;
+    padding-right: 8px;
+}
+.dob-div{
+    display: flex;
+    width:100% ;
+   
+}
+.gender-div{
+    display: flex;
+    width:100%;
+}
+.gender-items{
+    display: flex;
+    width:33%;
+    padding-top: 10px;
+    padding-left: 5px;
+    
+    border:1px solid #ccc;
+    border-radius: 5px;
+    margin-right: 8px;
+    
+}
+.genders{
+  margin-left:40%;
+    width:auto;
+}
+.genders-male{
+     margin-left:54%;
+    width:auto;
+}
+.gender-lbl{
+    color:black;
+    font-size: 16px;
+}
+p{
+font-size: 11.75px;
+color:#606770;
+padding-top: 10px;
+}
+.para{
+  font-size: 11.75px;  
+  color:#606770;
+padding-top: 7px;
+margin-top: 0;
+}
+.signup-div{
+display: flex;
+justify-content: center;
+margin-top: 10px;
+width:100%;
+
+}
+
+.signup-btn{
+    background-color: #00a400;
+    color:white;
+    border-radius: 5px;
+    padding:8px 60px 8px 60px ;
+    border: 0;
+    font-size: 16px; 
+}
+
+.login-a{
+    color: #1877f2;  
+    font-size: 18px;
+
+}
+.login-div{
+    display: flex;
+    width:100%;
+    justify-content: center;
+    padding: 15px;
+
+}
+
+.bottom{
+    height:166.33px;
+    width: 724px;
+}
